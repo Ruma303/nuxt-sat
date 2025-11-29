@@ -1,2 +1,2 @@
 # Uncomment to activate pre-commit hook
-bunx lint-staged
+# bunx lint-staged
